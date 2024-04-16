@@ -1,0 +1,3 @@
+Check the distribution of length and quality in your long-read data set. Perform a genome profiling through k-mer analysis to estimate genome size and heterozygosity (i.e. proportion of heterozygous sites across the genome).
+* QC on long reads ([Nanoplot](https://training.galaxyproject.org/topics/assembly/tutorials/chloroplast-assembly/tutorial.html#check-read-quality))
+* Genome profiling with k-mer analysis ([Meryl + GenomeScope](https://training.galaxyproject.org/topics/assembly/tutorials/vgp_genome_assembly/tutorial.html#genome-profile-analysis))
